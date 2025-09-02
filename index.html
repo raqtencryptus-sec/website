@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raqt Encryptus - Cybersecurity Experts</title>
+  <style>
+    :root {
+      --primary: #0a192f;
+      --accent: #64ffda;
+      --light: #ccd6f6;
+      --dark: #112240;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--primary);
+      color: var(--light);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--dark);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      color: var(--accent);
+      font-size: 1.8rem;
+    }
+    nav a {
+      color: var(--light);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: var(--accent);
+    }
+    section {
+      padding: 60px 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .hero {
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+    .hero img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    .services, .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .card {
+      background: var(--dark);
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    footer {
+      text-align: center;
+      background: var(--dark);
+      padding: 20px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+    .contact p {
+      margin: 10px 0;
+    }
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Raqt Encryptus</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Protecting Your Digital World</h2>
+  <p>We provide cutting-edge cybersecurity services to keep your business safe from online threats.</p>
+  <img src="https://images.pexels.com/photos/5380665/pexels-photo-5380665.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=500" alt="Cybersecurity banner">
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Raqt Encryptus is a cybersecurity company specializing in penetration testing, vulnerability scanning,
+    secure development, and online training. We empower businesses to stay secure and individuals to learn cybersecurity from experts.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <img src="https://images.pexels.com/photos/5935792/pexels-photo-5935792.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300" alt="Pentesting">
+      <h3>Penetration Testing</h3>
+      <p>Simulate real-world attacks to discover your system's vulnerabilities before hackers do.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.pexels.com/photos/5380667/pexels-photo-5380667.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300" alt="Scanning">
+      <h3>Vulnerability Scanning</h3>
+      <p>Automated and manual scanning to identify and assess security risks across your assets.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.pexels.com/photos/3861955/pexels-photo-3861955.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300" alt="Development">
+      <h3>Secure Development</h3>
+      <p>Build applications with security at the core using our expert development practices.</p>
+    </div>
+  </div>
+</section>
+
+<section id="courses">
+  <h2>Courses</h2>
+  <p>We offer industry-ready courses for beginners and professionals looking to grow in cybersecurity.</p>
+  <div class="courses">
+    <div class="card">
+      <img src="https://images.pexels.com/photos/1181351/pexels-photo-1181351.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300" alt="Ethical Hacking">
+      <h3>Ethical Hacking</h3>
+      <p>Learn how to ethically hack systems and strengthen defenses against real threats.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300" alt="Bug Bounty">
+      <h3>Bug Bounty Training</h3>
+      <p>Master the skills to find and report security bugs — get paid for securing systems.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>Email:raqtencryptus@gmail.com</p>
+  <p>Phone: +91-6200407432</p>
+  <p>Location: Jamshedpur, India</p>
+</section>
+
+<footer>
+  &copy; 2025 Raqt Encryptus. All rights reserved.
+</footer>
+
+</body>
+</html>
+
